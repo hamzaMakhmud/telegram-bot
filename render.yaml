@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: natijalar-boti
+    runtime: python
+    runtimeVersion: 3.11
+    buildCommand: pip install -r bot_requirements.txt
+    startCommand: python natija_bot_render.py
+    envVars:
+      - key: BOT_TOKEN
+        scope: run
+        sync: false
